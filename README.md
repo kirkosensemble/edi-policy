@@ -73,7 +73,7 @@ Version 1.0
 3. We would be delighted if other arts organisations used this document to assist with creating their own.  
 4. The document is open sourced so that the work and learning we have undertaken can be easily adapted as a starting point for other organisations developing their own policy. We would recommend that you do not use the document wholesale as this work needs to be tailored to each specific situation.
 
-This document is also available on GitHubœ
+This document is also available on GitHub, where changes can be easily tracked over time: [https://github.com/kirkosensemble/edi-policy](https://github.com/kirkosensemble/edi-policy)
 
 # 
 
