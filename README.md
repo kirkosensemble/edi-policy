@@ -349,7 +349,7 @@ Communication:
 
 # 7\. LINK TO APPENDICES {#7.-link-to-appendices}
 
-Please find all appendices here: [https://github.com/kirkosensemble/edi-policy/appendices\_edi\_kirkos.pdf](https://github.com/kirkosensemble/edi-policy/appendices_edi_kirkos.pdf)
+Please find all appendices here: [https://github.com/kirkosensemble/edi-policy/raw/main/appendices\_edi\_kirkos.pdf](https://github.com/kirkosensemble/edi-policy/raw/main/appendices_edi_kirkos.pdf)
 
 The appendices are: 
 
